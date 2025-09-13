@@ -1,0 +1,226 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  max-width: 1280px;
+  margin-inline: auto; /***indholdet er i midten***/
+}
+
+/************ Baggrunds farve************/
+body {
+  background-color: #fff3e7;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/***************Font Overskrift**********************/
+.roboto.uniquifier {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "andika";
+  src: url(./fonts/andika-regular-webfont.woff) format(".woff"),
+    url(./fonts/andika-regular-webfont.woff2) format(".woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+ul {
+  padding-left: 10px;
+}
+
+h1 {
+  background-color: #9bb7ff;
+  font-family: Roboto;
+  text-transform: uppercase;
+  word-wrap: break-word;
+  padding-left: 2px;
+  color: #1c1d1f;
+  /*text-shadow: 1px 1px 1px rgb(27, 10, 91);*/
+}
+
+h2 {
+  background-color: #fea95c;
+  font-family: andika, sans-serif;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  padding-left: 2px;
+  margin-top: 2px;
+  color: #1c1d1f;
+}
+
+.h2_galleri {
+  line-height: 200%;
+  padding-left: 10px;
+}
+
+h3 {
+  font-family: andika, sans-serif;
+  background-color: #f9c99b;
+  margin-top: 1%;
+  font-size: 0.9rem;
+  padding-left: 2px;
+  color: #1c1d1f;
+}
+
+@font-face {
+  font-family: "neuton";
+  src: url(./fonts/neuton-regular-webfont.woff) format(".woff"),
+    url(./fonts/neuton-regular-webfont.woff2) format(".woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+p {
+  font-family: neuton, sans-serif;
+  font-size: 0.8rem;
+  margin-block: 0.5rem;
+  line-height: 140%;
+  color: #1c1d1f;
+}
+
+nav li {
+  color: #1c1d1f;
+}
+
+a {
+  font-family: neuton, sans-serif;
+  background-color: #9bb7ff;
+  border-radius: 5%;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.button {
+  font-family: "Neuton", sans-serif;
+  background-color: #9bb7ff;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  padding: 0.5em 1em;
+  border: none; /*fjerner default borders*/
+  border-radius: 5px; /*runde hjørner på knap*/
+  display: inline-block; /*til padding og bredde*/
+  cursor: pointer; /*viser cursor når du hover*/
+  transition: background-color 0.3s ease; /*skifte farve ved hover, smooth fade*/
+}
+
+dl {
+  background-color: #ffeeca;
+  border-style: solid;
+  border-width: 2px 2px;
+  border-color: #fea95c;
+  font-family: neuton, sans-serif;
+  font-size: 0.8rem;
+  line-height: 150%;
+  margin-bottom: 0.3rem;
+}
+
+dt {
+  font-weight: bold;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+dd {
+  margin-left: 5px;
+  font-size: 0.7rem;
+}
+
+/*****************billeder************/
+img {
+  margin-block: 0.3rem;
+  border-style: solid;
+  color: #6979a3;
+}
+
+/*******************andet***************/
+main {
+  padding: 10px;
+}
+
+/*****************nav :visited {
+  color: rgb(216, 30, 30);
+}
+  *****************/
+
+ul {
+  list-style-type: none;
+  padding: 0%;
+}
+
+footer {
+  background-color: #9bb7ff;
+  font-family: neuton, sans-serif;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding: 10px;
+
+  list-style: none;
+  color: #1c1d1f;
+}
+
+/**************Menu************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #fff3e7;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-end;
+}
+
+.menu li {
+  margin-right: 15px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 8px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ea790f;
+}
+
+@media screen and (max-width: 840px) {
+  .menu {
+    display: none;
+  }
+}
